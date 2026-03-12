@@ -1,4 +1,4 @@
-APP = dpdk-firewall
+APP = graphshield
 
 SRC = main.c graph.c \
 nodes/rx_node.c \
