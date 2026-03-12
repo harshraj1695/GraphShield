@@ -1,0 +1,77 @@
+# Binaries
+/dpdk-firewall
+
+*.out
+*.exe
+
+# Object and static/shared libs
+*.o
+*.a
+*.so
+*.so.*
+*.lo
+*.la
+
+# Build directories
+/build/
+/bin/
+/lib/
+/obj/
+/cmake-build-*/
+
+# CMake / Autotools / Ninja / Meson
+CMakeCache.txt
+CMakeFiles/
+cmake_install.cmake
+compile_commands.json
+Makefile.in
+aclocal.m4
+autom4te.cache/
+libtool
+m4/
+.ninja_deps
+.ninja_log
+meson-private/
+meson-logs/
+meson-info/
+
+# Debug / profiling / sanitizer
+*.dSYM/
+*.gcda
+*.gcno
+*.gcov
+*.prof
+*.profraw
+*.profdata
+*.su
+
+# Logs / runtime output
+*.log
+*.tmp
+*.swp
+*.swo
+*.pid
+*.seed
+fw.log
+
+# Core dumps
+core
+core.*
+vgcore.*
+
+# DPDK runtime leftovers
+*.rte
+rte_config.h.bak
+
+# Editor / IDE
+.vscode/
+.idea/
+*.iml
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Optional local env files
+.env
+.env.*
