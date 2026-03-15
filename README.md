@@ -246,4 +246,3 @@ In `net_af_packet` mode, this application processes packet copies from Linux int
 
 ---
 
-If you want, next step can be extending README with packet examples for each CLI policy and expected trace outputs per scenario.
