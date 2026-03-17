@@ -1,4 +1,5 @@
 APP = graphshield
+PACKAGE = $(APP)-src.tar.gz
 
 SRC = main.c graph.c \
 nodes/rx_node.c \
@@ -20,5 +21,12 @@ LDFLAGS += $(shell pkg-config --libs libdpdk)
 all:
 	gcc $(SRC) $(CFLAGS) -o $(APP) $(LDFLAGS)
 
+package:
+	tar --warning=no-file-changed \
+		--exclude-vcs \
+		--exclude='./$(APP)' \
+		--exclude='./$(PACKAGE)' \
+		-czf $(PACKAGE) .
+
 clean:
-	rm -f $(APP)
+	rm -f $(APP) $(PACKAGE)
